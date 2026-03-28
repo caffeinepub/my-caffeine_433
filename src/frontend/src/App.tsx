@@ -66,19 +66,6 @@ export default function App() {
       {screen === "leaderboard" && (
         <LeaderboardScreen entries={leaderboard} onRestart={handleRestart} />
       )}
-
-      {/* Footer */}
-      <footer className="text-center py-4 text-xs text-muted-foreground">
-        © {new Date().getFullYear()}. Built with ❤️ using{" "}
-        <a
-          href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(window.location.hostname)}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="underline hover:text-primary"
-        >
-          caffeine.ai
-        </a>
-      </footer>
     </div>
   );
 }
